@@ -2,13 +2,13 @@
 <rect width="840" height="250" rx="22" fill="#F5F2FB"/>
 <path d="M 52 42 Q 53.76 48.24 60 50 Q 53.76 51.76 52 58 Q 50.24 51.76 44 50 Q 50.24 48.24 52 42 Z" fill="#8E7FB8"/>
 <text x="68" y="55" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#6B6185" text-anchor="start" letter-spacing="2.5">NO ÚLTIMO ANO</text>
-<text x="44" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">374</text>
+<text x="44" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">375</text>
 <text x="44" y="142" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B6185" text-anchor="start">contribuições</text>
 <path d="M 216 84 V 140" stroke="#E2DBF0" stroke-width="1.5"/>
-<text x="232" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">43</text>
+<text x="232" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">44</text>
 <text x="232" y="142" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B6185" text-anchor="start">dias ativos</text>
 <path d="M 404 84 V 140" stroke="#E2DBF0" stroke-width="1.5"/>
-<text x="420" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">0</text>
+<text x="420" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">1</text>
 <text x="420" y="142" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B6185" text-anchor="start">dias seguidos agora</text>
 <path d="M 592 84 V 140" stroke="#E2DBF0" stroke-width="1.5"/>
 <text x="608" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">10</text>
