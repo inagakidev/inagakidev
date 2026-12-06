@@ -2,27 +2,27 @@
 <rect width="840" height="250" rx="22" fill="#F5F2FB"/>
 <path d="M 52 42 Q 53.76 48.24 60 50 Q 53.76 51.76 52 58 Q 50.24 51.76 44 50 Q 50.24 48.24 52 42 Z" fill="#8E7FB8"/>
 <text x="68" y="55" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#6B6185" text-anchor="start" letter-spacing="2.5">NO ÚLTIMO ANO</text>
-<text x="44" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">495</text>
+<text x="44" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">511</text>
 <text x="44" y="142" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B6185" text-anchor="start">contribuições</text>
 <path d="M 216 84 V 140" stroke="#E2DBF0" stroke-width="1.5"/>
-<text x="232" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">47</text>
+<text x="232" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">48</text>
 <text x="232" y="142" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B6185" text-anchor="start">dias ativos</text>
 <path d="M 404 84 V 140" stroke="#E2DBF0" stroke-width="1.5"/>
-<text x="420" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">1</text>
+<text x="420" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">2</text>
 <text x="420" y="142" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B6185" text-anchor="start">dias seguidos agora</text>
 <path d="M 592 84 V 140" stroke="#E2DBF0" stroke-width="1.5"/>
 <text x="608" y="120" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#2B2540" text-anchor="start">10</text>
 <text x="608" y="142" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#6B6185" text-anchor="start">repositórios públicos</text>
 <clipPath id="barra"><rect x="44" y="172" width="752" height="12" rx="6"/></clipPath>
 <g clip-path="url(#barra)">
-<rect x="44.0" y="172" width="417.7" height="12" fill="#5B4E80"/>
-<rect x="461.2" y="172" width="241.1" height="12" fill="#8E7FB8"/>
-<rect x="701.8" y="172" width="47.0" height="12" fill="#B8A9D9"/>
-<rect x="748.3" y="172" width="41.6" height="12" fill="#DCD3F0"/>
-<rect x="789.4" y="172" width="7.1" height="12" fill="#E2DBF0"/>
+<rect x="44.0" y="172" width="420.3" height="12" fill="#5B4E80"/>
+<rect x="463.8" y="172" width="240.8" height="12" fill="#8E7FB8"/>
+<rect x="704.1" y="172" width="45.6" height="12" fill="#B8A9D9"/>
+<rect x="749.3" y="172" width="40.8" height="12" fill="#DCD3F0"/>
+<rect x="789.6" y="172" width="6.9" height="12" fill="#E2DBF0"/>
 </g>
 <rect x="44" y="205" width="10" height="10" rx="3" fill="#5B4E80"/>
-<text x="60" y="214" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#6B6185" text-anchor="start">TypeScript 55%</text>
+<text x="60" y="214" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#6B6185" text-anchor="start">TypeScript 56%</text>
 <rect x="170.8" y="205" width="10" height="10" rx="3" fill="#8E7FB8"/>
 <text x="186.8" y="214" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#6B6185" text-anchor="start">PHP 32%</text>
 <rect x="247.20000000000002" y="205" width="10" height="10" rx="3" fill="#B8A9D9"/>
